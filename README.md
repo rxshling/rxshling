@@ -1,4 +1,4 @@
-<h2 align="center">Hey Everyone, its rxshling!! </h2>
+<h2 align="center">hey everyone, its nei (rxshling) !! </h2>
 
 <!-- <h3 align="center">💻 Welcome to My GitHub Universe!</h3> -->
 
@@ -15,7 +15,7 @@
 
 <br/>
 
-### 📊 GitHub Stats
+
 <div align="center">
   <a href="https://github.com/rxshling">
     <img height="165" src="https://github-stats-extended.vercel.app/api?username=rxshling&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=0d1117" alt="rxshling's GitHub Stats" />
@@ -27,3 +27,11 @@
     <img height="165" src="https://github-profile-trophy.vercel.app/?username=rxshling&theme=discord&no-frame=true&row=1&column=6&margin-w=15" alt="GitHub Trophies" />
   </a> -->
 </div>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/rxshling">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rxshling&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&hide_border=true" alt="rxshling's Activity Graph" />
+  </a>
+</p>
