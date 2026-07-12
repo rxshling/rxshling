@@ -1,4 +1,4 @@
-<img width="296" height="163" alt="image" src="https://github.com/user-attachments/assets/67a1ddf4-9f0a-45f0-a314-96be44652722" /><h2 align="center">😎 Hey Everyone, I'm Rachel Joy</h2>
+<h2 align="center">😎 Hey Everyone, I'm Rachel Joy</h2>
 <h3 align="center">💻 Welcome to My GitHub Universe!</h3>
 
 <br/>
@@ -14,42 +14,19 @@
 
 <br/>
 
-<!-- Visitor Badge -->
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rxshling&label=visitors&color=2ea043&style=flat" alt="Visitors" />
-</p>
+### 📊 GitHub Stats
+### 📊 GitHub Stats
 
-<!-- Social Links -->
-<p align="left">
-  <a href="mailto:rachel.pacot@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/ryshryy">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<div align="center">
+
+[![rxshling's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rxshling&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=0d1117)](https://github.com/rxshling)
 
 <br/>
 
-### 📊 GitHub Stats
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rxshling&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117)](https://github.com/rxshling)
 
-<!-- GitHub Stats Card -->
-<p align="center">
-  <a href="https://github.com/rxshling">
-    <img src="https://github-readme-stats.vercel.app/api?username=rxshling&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=0d1117" alt="rxshling's GitHub Stats" />
-  </a>
-</p>
+<br/>
 
-<!-- Top Languages Card -->
-<p align="center">
-  <a href="https://github.com/rxshling">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rxshling&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
-  </a>
-</p>
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=rxshling&theme=discord&no-frame=true&row=1&column=6&margin-w=15)](https://github.com/rxshling)
 
-<!-- Trophies (Optional, matching the bottom of the image) -->
-<p align="center">
-  <a href="https://github.com/rxshling">
-    <img src="https://github-profile-trophy.vercel.app/?username=rxshling&theme=discord&no-frame=true&row=1&column=6&margin-w=15" alt="GitHub Trophies" />
-  </a>
-</p>
+</div>
