@@ -1,5 +1,6 @@
-<h2 align="center">😎 Hey Everyone, I'm Rachel Joy</h2>
-<h3 align="center">💻 Welcome to My GitHub Universe!</h3>
+<h2 align="center">Hey Everyone, its rxshling!! </h2>
+
+<!-- <h3 align="center">💻 Welcome to My GitHub Universe!</h3> -->
 
 <br/>
 
