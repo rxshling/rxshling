@@ -15,18 +15,14 @@
 <br/>
 
 ### 📊 GitHub Stats
-### 📊 GitHub Stats
-
 <div align="center">
-
-[![rxshling's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rxshling&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=0d1117)](https://github.com/rxshling)
-
-<br/>
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rxshling&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117)](https://github.com/rxshling)
-
-<br/>
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=rxshling&theme=discord&no-frame=true&row=1&column=6&margin-w=15)](https://github.com/rxshling)
-
+  <a href="https://github.com/rxshling">
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=rxshling&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=0d1117" alt="rxshling's GitHub Stats" />
+  </a>
+  <a href="https://github.com/rxshling">
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rxshling&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
+  </a>
+  <!-- <a href="https://github.com/rxshling">
+    <img height="165" src="https://github-profile-trophy.vercel.app/?username=rxshling&theme=discord&no-frame=true&row=1&column=6&margin-w=15" alt="GitHub Trophies" />
+  </a> -->
 </div>
