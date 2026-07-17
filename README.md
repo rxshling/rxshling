@@ -28,10 +28,10 @@
   </a> -->
 </div>
 
-<br/>
+<!-- <br/>
 
 <p align="center">
   <a href="https://github.com/rxshling">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=rxshling&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&hide_border=true" alt="rxshling's Activity Graph" />
   </a>
-</p>
+</p> -->
