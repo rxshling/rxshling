@@ -1,9 +1,6 @@
-<h2 align="center">hey everyone, its nei (rxshling) !! </h2>
+<!-- <h2 align="center">hey everyone, its nei (rxshling) !! </h2>
 
 <!-- <h3 align="center">💻 Welcome to My GitHub Universe!</h3> -->
-
-<br/>
-
 <div align="left">
   <ul>
     <!-- <li>🧑‍💻 <strong>Building</strong> platforms like <em>Sakahi</em> and <em>FeatherFinance</em> to modernize farming operations and agritech.</li> -->
@@ -12,9 +9,6 @@
     <li>🤝 <strong>Open to collaboration</strong> on innovative tech-for-good projects and startup ventures.</li>
   </ul>
 </div>
-
-<br/>
-
 
 <div align="center">
   <a href="https://github.com/rxshling">
